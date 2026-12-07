@@ -9,8 +9,11 @@ Official PHP client for the [SMSVAR](https://smsvar.com) SMS verification API. B
 
 ## Install
 
+With Composer, add this repository and require the package:
+
 ```bash
-composer require smsvar/smsvar-php
+composer config repositories.smsvar vcs https://github.com/smsvar/smsvar-php
+composer require smsvar/smsvar-php:^1.0
 ```
 
 Without Composer, download this repository and `require 'smsvar-php/autoload.php';`.
@@ -166,7 +169,7 @@ php tests/run.php   # starts tests/mock_server.py automatically (needs python3)
 
 ## Türkçe
 
-SMSVAR SMS onay API'sinin resmi PHP kütüphanesi. Kurulum `composer require smsvar/smsvar-php`, belge: https://smsvar.com/sms-onay-api. Ücretsiz denemek için anahtar yerine `sandbox` yazın.
+SMSVAR SMS onay API'sinin resmi PHP kütüphanesi. Kurulum için yukarıdaki Install bölümüne bakın, belge: https://smsvar.com/sms-onay-api. Ücretsiz denemek için anahtar yerine `sandbox` yazın.
 
 ## License
 
