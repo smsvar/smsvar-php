@@ -1,0 +1,29 @@
+{
+    "name": "smsvar/smsvar-php",
+    "description": "Official PHP client for the SMSVAR SMS verification API: virtual numbers for WhatsApp, Telegram, Google and other apps.",
+    "type": "library",
+    "keywords": ["smsvar", "sms", "sms verification", "virtual number", "otp", "sms onay", "sanal numara", "api"],
+    "homepage": "https://smsvar.com/en/sms-verification-api",
+    "license": "MIT",
+    "authors": [
+        {"name": "IRODEV LTD", "homepage": "https://smsvar.com"}
+    ],
+    "support": {
+        "docs": "https://smsvar.com/en/sms-verification-api",
+        "issues": "https://github.com/smsvar/smsvar-php/issues",
+        "source": "https://github.com/smsvar/smsvar-php"
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-curl": "Faster requests with connection reuse; without it allow_url_fopen is used"
+    },
+    "autoload": {
+        "psr-4": {"Smsvar\\": "src/"}
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
